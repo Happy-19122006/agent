@@ -1,0 +1,43 @@
+# AADI - Autonomous, Absolute, Dynamic Intelligence
+# Requirements file for Python dependencies
+
+# Core Python libraries (included with Python 3.7+)
+# No external dependencies required - AADI uses only standard library
+
+# Optional dependencies for enhanced functionality:
+# (Uncomment if you want to add these features)
+
+# For enhanced JSON handling and data processing
+# ujson>=5.0.0
+
+# For advanced text processing and NLP
+# nltk>=3.7
+# spacy>=3.4.0
+
+# For web interface (if you want to add a web UI)
+# flask>=2.0.0
+# fastapi>=0.68.0
+
+# For database storage (if you want persistent storage)
+# sqlite3  # Built into Python
+# sqlalchemy>=1.4.0
+
+# For configuration management
+# pyyaml>=6.0
+# configparser  # Built into Python
+
+# For logging and monitoring
+# logging  # Built into Python
+# colorama>=0.4.4  # For colored console output
+
+# For testing (if you want to add unit tests)
+# pytest>=6.0.0
+# pytest-cov>=2.12.0
+
+# For documentation generation
+# sphinx>=4.0.0
+# sphinx-rtd-theme>=0.5.0
+
+# Note: AADI is designed to work with Python 3.7+ standard library only
+# All core functionality is implemented without external dependencies
+# This ensures maximum compatibility and easy deployment
